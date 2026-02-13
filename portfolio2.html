@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #e0f7fa;
+            margin: 0;
+            padding: 0;
+            text-align: center;
+            border: 5px solid #0077b6; /* outer page boundary */
+        }
+
+        /* main content box (page inside page) */
+        .main-box {
+            background-color: #ffffff;
+            margin: 20px auto;
+            padding: 30px;
+            border-radius: 15px;
+            max-width: 800px;
+            text-align: center;
+            border: 3px solid #023e8a; /* inner border */
+        }
+
+        h1 {
+            color: #0077b6;
+            margin-bottom: 15px;
+        }
+
+        h2 {
+            color: #ff7f50;
+            margin: 15px 0 10px 0;
+        }
+
+        p, label, input, textarea, li {
+            font-size: 16px;
+        }
+
+        img {
+            border: 2px solid #0077b6;
+            border-radius: 8px;
+            margin: 10px;
+            width: 250px;
+            height: 250px;
+            object-fit: cover;
+        }
+
+        ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        ul li {
+            background-color: #caf0f8;
+            margin: 5px auto;
+            padding: 8px;
+            border-radius: 5px;
+            max-width: 500px;
+        }
+
+        input, textarea {
+            width: 60%;
+            padding: 6px;
+            margin: 5px 0 10px 0;
+            border-radius: 5px;
+            border: 1px solid #0077b6;
+        }
+
+        textarea {
+            height: 60px;
+        }
+
+        button {
+            padding: 8px 15px;
+            background-color: #0077b6;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        .label-bold {
+            font-weight: bold;
+            color: #023e8a;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="main-box">
+        <h1>Portfolio</h1>
+
+        <h2>🎯 Goal</h2>
+        <p>To become a skilled Full Stack Developer and build efficient, user-friendly web applications.</p>
+
+        <h2>📜 Certificates</h2>
+        <img src="crt.png" alt="Certificate 1">
+        <img src="ert.png" alt="Certificate 2">
+
+        <h2>👤 Profile Info</h2>
+        <p><span class="label-bold">Name:</span> Dipanshu</p>
+        <p><span class="label-bold">Email:</span> 123@gmail.com</p>
+        <p><span class="label-bold">D.O.B:</span> xx/yy/zz</p>
+
+        <h2>✨ Key Achievements</h2>
+        <ul>
+            <li>Developed a multi-page static website project</li>
+            <li>Practiced Data Structures and Algorithms regularly</li>
+            <li>Improved problem-solving efficiency through daily coding</li>
+            <li>Participated in competitions</li>
+        </ul>
+
+        <h2>🎯 Hobbies</h2>
+        <ul>
+            <li>Coding and building mini projects</li>
+            <li>Solving logical and programming problems</li>
+            <li>Learning new technologies</li>
+            <li>Playing cricket / badminton</li>
+            <li>Listening to music</li>
+            <li>Fitness and home workouts</li>
+        </ul>
+
+        <h2>👨‍💻 Profile</h2>
+        <p>Aspiring Full Stack Developer with foundational knowledge of HTML and Java. Actively enhancing skills in backend development and logical programming. Eager to contribute to real-world projects and gain practical experience.</p>
+
+        <h2>📬 Contact Me</h2>
+        <form>
+            <label class="label-bold" for="name">Name:</label><br>
+            <input type="text" placeholder="Enter Name"><br>
+            
+            <label class="label-bold" for="email">Email:</label><br>
+            <input type="text" placeholder="Enter Email"><br>
+            
+            <label class="label-bold" for="query">Query:</label><br>
+            <textarea placeholder="Write your message"></textarea><br>
+            
+            <button type="submit">Submit</button>
+        </form>
+    </div>
+
+</body>
+</html>
